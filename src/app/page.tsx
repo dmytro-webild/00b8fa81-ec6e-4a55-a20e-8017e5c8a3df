@@ -69,7 +69,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-woman-black-dress-sits-before-wall-books-christmas-decor_8353-8829.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-woman-black-dress-sits-before-wall-books-christmas-decor_8353-8829.jpg?_wi=1"
       imageAlt="Inside our boutique"
       mediaAnimation="slide-up"
     />
@@ -182,7 +182,7 @@ export default function LandingPage() {
           title: "In-Store Pickup",
           description: "Order online and collect at your convenience.",
           tag: "Easy",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-black-dress-sits-before-wall-books-christmas-decor_8353-8829.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-black-dress-sits-before-wall-books-christmas-decor_8353-8829.jpg?_wi=2",
           imageAlt: "Pregnant woman standing with daughter by the window",
         },
         {
